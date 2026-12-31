@@ -30,5 +30,6 @@ config ZMK_DISPLAY_STATUS_SCREEN_CUSTOM
     select LV_FONT_MONTSERRAT_18
     select LV_USE_IMG
     select LV_USE_CANVAS
+    select ZMK_WPM
 
 endif # SHIELD_NICE_VIEW_BATTERY
