@@ -1,0 +1,16 @@
+#include "microdox_trackpad.dtsi"
+#include <input/processors.dtsi>
+#include <dt-bindings/zmk/input_transform.h>
+
+&glidepoint_listener {
+    status = "okay";
+    input-processors = <&zip_xy_scaler 5 2>;
+
+    /* When scroll layer is active, convert movement into scroll instead */
+    scroll_override {
+        layers = <6>; /* SCR_LAY in microdox.keymap */
+        input-processors = <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)
+                            &zip_xy_to_scroll_mapper
+                            &zip_scroll_scaler 2 16>;
+    };
+};

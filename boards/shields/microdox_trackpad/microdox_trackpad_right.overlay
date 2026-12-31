@@ -1,0 +1,28 @@
+#include "microdox_trackpad.dtsi"
+
+&oled {
+    status = "disabled";
+};
+
+&gpio1 {
+    status = "okay";
+};
+
+&pro_micro_i2c {
+    status = "okay";
+
+    glidepoint: glidepoint@2a {
+        compatible = "cirque,pinnacle";
+        reg = <0x2a>;
+
+        dr-gpios = <&gpio1 1 (GPIO_ACTIVE_HIGH)>; // 1 and high works, low does not
+
+        sensitivity = "1x"; // keep this on 1x, doesn't reach to edges of trackpad otherwise
+        y-invert;
+        no-taps; // clicks come from the keyboard, taps didn't register reliably and couldn't drag
+    };
+};
+
+&glidepoint_split {
+    device = <&glidepoint>;
+};
