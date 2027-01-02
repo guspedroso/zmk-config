@@ -108,6 +108,7 @@
     compatible = "zmk,keymap";
 
     default_layer {
+      display-name = "Default";
       //
       // ,-----------------------------.   ,-----------------------------.
       // |  Q  |  W  |  E  |  R  |  T  |   |  Y  |  U  |  I  |  O  |  P  |
@@ -148,6 +149,7 @@
     };
 
     sym_layer {
+      display-name = "Symbols";
       // left thumb holding.
       // ,-----------------------------.   ,-----------------------------.
       // |  ~  |     |     |     |     |   |     |  _  |  +  |  {  |  }  |
@@ -167,6 +169,7 @@
     };
 
     num_layer {
+      display-name = "Numbers";
       // right thumb holding.
       // ,-----------------------------.   ,-----------------------------.
       // |  `  |     |     |     |     |   |     |  -  |  =  |  [  |  ]  |
@@ -186,6 +189,7 @@
     };
 
     nav_layer {
+      display-name = "Arrows";
       // left index holding.
       // ,-----------------------------.   ,-----------------------------.
       // | ESC |     |     |     |     |   |     |     |  UP |     | BSPC|
@@ -205,6 +209,7 @@
     };
 
     bth_layer {
+      display-name = "BT / Fn";
       // right index holding.
       // ,-----------------------------.   ,-----------------------------.
       // | ESC | F1  | F2  | F3  | F4  |   |     |     |     |     | BSPC|
@@ -224,6 +229,7 @@
     };
 
     mou_layer {
+      display-name = "Mouse";
       // right thumb toggle.
       // ,-----------------------------.   ,-----------------------------.
       // |     |     |     |     |     |   |     |     |     |     |     |
@@ -243,6 +249,7 @@
     };
 
     scr_layer {
+      display-name = "Scroll";
       // scroll layer (trackpad movement -> scroll).
       // ,-----------------------------.   ,-----------------------------.
       // |     |     |     |     |     |   |     |     |     |     |     |
